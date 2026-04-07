@@ -9,7 +9,7 @@ function greetUser() {
         return;
     }
 
-    output.textContent = 'Привет, ' + name + '! Добро пожаловать в мир веб-технологий!';
+    output.textContent = 'Привет, ' + name;
     output.style.color = '#27ae60';
     nameInput.value = '';
 }
