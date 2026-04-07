@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lab 9</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <main>
+        <section id="plain_text">
+            <h2>Текст</h2>
+            <p>Веб-сервером называется программное обеспечение либо аппаратное устройство, которое хранит, обрабатывает и предоставляет нужные пользователям веб-страницы и иные ресурсы по запросу. Он принимает от браузеров HTTP-запросы, обрабатывает их и возвращает ответы HTTP с запрашиваемыми ресурсами. </p>
+
+            <p>HTML задаёт структуру страницы, CSS отвечает за её внешний вид, а JavaScript добавляет интерактивность.</p>
+        </section>
+
+        <section id="list">
+            <h2>Пример списка</h2>
+            <ul>
+                <li>HTML - язык разметки гипертекста</li>
+                <li>CSS - каскадные таблицы стилей</li>
+                <li>JavaScript - язык программирования для веба</li>
+                <li>HTTP/HTTPS - протоколы передачи данных</li>
+            </ul>
+        </section>
+
+        <section id="links">
+            <h2>Ссылки</h2>
+            <ol>
+                <li><a href="https://developer.mozilla.org/ru/">MDN Web Docs</a> - документация по веб-технологиям</li>
+                <li><a href="https://www.w3schools.com/">W3Schools</a> - обучающий портал</li>
+                <li><a href="https://htmlacademy.ru/">HTML Academy</a> - интерактивные курсы</li>
+            </ol>
+        </section>
+        
+        <section id="interactive">
+            <h2>Кнпчк</h2>
+
+            <div class="form-block">
+                <h3>Форма обратной связи</h3>
+                <input type="text" id="nameInput" placeholder="Введите ваше имя">
+                <button onclick="greetUser()">Приветствовать</button>
+                <p id="greeting-output"></p>
+            </div>
+        </section> 
+        
+ <script src="script.js"></script>
+    </main>
+
+</body>
+</html>
